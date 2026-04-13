@@ -1,0 +1,37 @@
+h1{
+    font-size:40px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(54, 52, 52);
+    width: 600px; 
+}
+
+.head{
+    margin-left: 70px;
+}
+
+.main-1{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    padding: 0px 70px;
+    gap: 60px;
+}
+.one{
+    width: 600px;
+ }
+
+.two{
+    width: 600px;
+ } 
+ .all{
+    padding-bottom: 80px;
+ }
+
+
+
+

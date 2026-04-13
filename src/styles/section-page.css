@@ -1,0 +1,56 @@
+section{
+    height: 650px;
+}
+
+.study{
+    width: 600px;
+    height: 600px;
+}
+
+.man{
+    display: flex;
+    gap: 80px;
+}
+
+.hero{
+    font-size:50px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    padding-top: 50px;
+}
+.whole{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+}
+
+.hero-1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(54, 52, 52);
+    width: 570px;
+}
+h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+}
+
+input{
+    width: 550px;
+    height: 25px;
+    padding-left: 15px;
+}
+
+
+button{
+    color: white;
+    background-color: black;
+    width: 150px;
+    height: 35px;
+}
+
+.btn{
+    display: flex;
+    justify-content: end;
+}
+

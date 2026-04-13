@@ -1,0 +1,46 @@
+
+.main-3{
+    background-color: white;
+}
+
+.logo-3{
+    width: 34px;
+    height: 34px;
+    border-radius: 15px;
+}
+
+.insta-3{
+    width: 30px;
+    height: 30px;
+
+}
+.face-3{
+    width: 30px;
+    height: 30px;
+
+}
+.nav-bar-3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0px 20px;
+}
+
+.boo-3{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.name-3{
+    color: black;
+}
+
+.foo-3{
+    display: flex;
+    gap: 20px;
+ 
+}
+h4{
+    font-size: 18px;
+}
